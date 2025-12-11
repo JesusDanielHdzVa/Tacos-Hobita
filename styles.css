@@ -1,0 +1,355 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Olivia', serif;
+            scroll-behavior: smooth; /* Desplazamiento suave al navegar */
+        }
+
+        header {
+            color: white;
+            padding: 1.5rem 0; /* Un poco más de espacio arriba y abajo */
+            position: absolute;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            
+            /* AQUÍ ESTÁ LA MAGIA DEL CENTRADO */
+            display: flex;
+            flex-direction: column; /* Pone el Logo arriba y el Menú abajo */
+            justify-content: center; /* Centra verticalmente */
+            align-items: center;     /* Centra horizontalmente */
+            gap: 15px;               /* Espacio entre el logo y las letras del menú */
+        }
+
+        /* Hacemos el logo un poco más grande ya que ahora es protagonista */
+        .logo {
+            font-family: 'Lobster', cursive;
+            font-size: 2rem;
+            color: #ff4500; /* Color naranja para destacar */
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px; /* Más espacio entre las opciones del menú */
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ff4500;
+            border-bottom: 2px solid #ff4500; /* Pequeña línea al pasar el mouse */
+        }
+
+        /* --- SECCIÓN 1: INICIO --- */
+        #inicio {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            /* El fondo se manejará con JS, pero ponemos uno por defecto */
+            background-size: cover;
+            background-position: center;
+            transition: background-image 1s ease-in-out;
+            /* Gradiente alrededor (simulado con box-shadow inset) */
+            box-shadow: inset 0 0 100px rgba(0, 0, 255, 0.5); /* Azulado */
+        }
+
+        /* Capa oscura para que el texto se lea bien */
+        #inicio::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+
+        /* Hover sobre la sección principal cambia el gradiente a rojo */
+        #inicio:hover {
+             box-shadow: inset 0 0 150px rgba(255, 0, 0, 0.6);
+             transition: box-shadow 0.5s ease;
+        }
+
+        .inicio-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .inicio-content h1 {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            font-family: 'Olivia', serif; /* Fuente especial */
+        }
+
+        .btn-menu {
+            padding: 15px 30px;
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            border-radius: 5px;
+            border: 2px solid #ff4500;
+            transition: all 0.3s;
+        }
+
+        .btn-menu:hover {
+            background-color: #ff4500;
+            color: white;
+        }
+
+        /* --- SECCIÓN 2: MENÚ --- */
+        #menu {
+            padding: 80px 20px;
+            background-color: #444; /* Color crema claro */
+            text-align: center;
+        }
+
+        #menu h2 {
+            margin-bottom: 40px;
+            color: white;
+        }
+
+        .galeria-menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+
+
+        /* --- SECCIÓN 3: UBICACIONES --- */
+        #ubicaciones {
+            padding: 80px 20px;
+            /* Fondo fijo tipo Parallax */
+            background-image: url('https://via.placeholder.com/1920x1080?text=Fondo+Tacos+Fijo'); 
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            color: white;
+        }
+        
+        /* Caja semitransparente para que se lea el texto sobre el fondo */
+        .ubicacion-info {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 30px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+        }
+
+        /* Fuente especial para palabras clave */
+        .font-destacada {
+            font-family: 'Lobster', cursive;
+            color: #ffcc00; /* Amarillo */
+            font-size: 1.5rem;
+        }
+
+        .mapa-container {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            height: 350px;
+            border: 5px solid white;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* --- SECCIÓN 4: CONTACTO --- */
+        #contacto {
+            padding: 80px 20px;
+            background-color: #f9f3e3; /* Mismo color que el menú */
+            text-align: center;
+        }
+
+        .contacto-box {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .social-icons i {
+            font-size: 2.5rem;
+            color: #333;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        .social-icons i:hover {
+            color: #ff4500;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .productos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            text-align: left;
+        }
+
+        .producto-card {
+            background-color: black; 
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0); 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .producto-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2); 
+        }
+
+        .producto-card img {
+            width: 100%;
+            height: 400px; 
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 1rem; 
+            background-color: #444;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .producto-card .categoria {
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: white; 
+            margin-bottom: 1rem;
+            flex-grow: 0;
+        }
+
+        .producto-card p {
+            font-size: 1.6rem;
+            color: #444; 
+        }
+        .modal {
+            display: none; /* Oculto por defecto */
+            position: fixed; 
+            z-index: 2000; /* Por encima de todo, incluso del header */
+            left: 0;
+            top: 0;
+            width: 100%; 
+            height: 100%; 
+            background-color: rgba(0,0,0,0.8); /* Fondo negro semitransparente */
+            backdrop-filter: blur(5px); /* Efecto borroso en el fondo */
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-contenido {
+            background-color: #fff;
+            margin: 15% auto; /* Centrado */
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            animation: aparecer 0.4s ease;
+        }
+
+        @keyframes aparecer {
+            from {transform: scale(0.7); opacity: 0;}
+            to {transform: scale(1); opacity: 1;}
+        }
+
+        .modal-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .modal-flex img {
+            flex: 1;
+            max-width: 400px;
+            width: 100%;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .texto-modal {
+            flex: 1;
+            min-width: 250px;
+            color: #333;
+            text-align: left;
+        }
+
+        .texto-modal h2 {
+            color: #ff4500;
+            font-family: 'Lobster', cursive;
+            margin-bottom: 10px;
+        }
+
+        .btn-pedir {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .cerrar {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            color: #aaa;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .cerrar:hover {
+            color: #ff4500;
+        }

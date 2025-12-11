@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tacos Los Mejores</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Nuestro Menú</a></li>
+                <li><a href="#ubicaciones">Ubicaciones</a></li>
+                <li><a href="#contacto">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <div class="inicio-content">
+            <h1>El sabor auténtico de México</h1> 
+            <a href="#menu" class="btn-menu">Conoce nuestro menú</a>
+        </div>
+    </section>
+
+    <section id="menu">
+    <h2>Nuestra selección hecha por y para ti</h2>
+        <div class="galeria-menu">
+            
+            <div class="producto-card">
+                <img 
+                    src="media/trompo.jpg" 
+                    alt="Tacos de Trompo"
+                    data-titulo="Tacos de Trompo"
+                    data-descripcion="La especialidad de la casa: cerdo marinado en adobo rojo selecto, con piña, cilantro y cebolla."
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Tacos de trompo</p>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img 
+                    src="media/piratas.jpg" 
+                    alt="Pirata de Bistec"
+                    data-titulo="Pirata de Bistec"
+                    data-descripcion="Gigante tortilla de harina con costra de queso crujiente, rellena de bistec de primera calidad y aguacate."
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Tacos de bistec / Piratas</p>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img 
+                    src="media/gringas.jpg" 
+                    alt="Gringas"
+                    data-titulo="Gringas"
+                    data-descripcion="La combinación perfecta: Queso asadero fundido y carne al pastor en tortilla de harina."
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Gringas</p>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img 
+                    src="media/picadillo.jpg" 
+                    alt="Tacos de Picadillo"
+                    data-titulo="Tacos de Picadillo"
+                    data-descripcion="Guiso casero tradicional de carne molida con papas y zanahoria, sazonado como en casa."
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Tacos de picadillo</p>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img 
+                    src="media/trompo.jpg" 
+                    alt="Orden de Trompo"
+                    data-titulo="Orden de Trompo"
+                    data-descripcion="Orden de 5 tacos con tortilla recién hecha, copia y mucha salsa."
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Tacos de trompo</p>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img 
+                    src="media/tripa.jpg" 
+                    alt="Tacos de Tripa"
+                    data-titulo="Tacos de Tripa"
+                    data-descripcion="Tripa de leche bien lavada y doradita al punto exacto. ¡Crujientes por fuera y suaves por dentro!"
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Tacos de tripa</p>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img 
+                    src="media/birria.jpg" 
+                    alt="Tacos de Birria"
+                    data-titulo="Tacos de Birria"
+                    data-descripcion="Carne de res cocinada a fuego lento en su jugo, servida con su consomé para chopear."
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Tacos de birria</p>
+                </div>
+            </div>
+
+            <div class="producto-card">
+                <img 
+                    src="media/chicharron.jpg" 
+                    alt="Tacos de Chicharrón"
+                    data-titulo="Tacos de Chicharrón"
+                    data-descripcion="Chicharrón prensado en salsa verde picosita. Un clásico que no puede faltar."
+                    onclick="abrirModal(this)"
+                    style="cursor: pointer;"
+                >
+                <div class="card-content">
+                    <p class="categoria">Tacos de chicharron</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="ubicaciones">
+        <div class="ubicacion-info">
+            <h2>Encuéntranos</h2>
+            <p>Estamos ubicados en el corazón de la ciudad.</p>
+            <p>Calle: <span class="font-destacada">Av. Revolución #123</span></p>
+            <p>Zona: <span class="font-destacada">Centro Histórico</span></p>
+            <br>
+            <p>¡Ven por los mejores tacos de la región!</p>
+        </div>
+        <div class="mapa-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.688327339796!2d-100.312!3d25.686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDQxJzEwLjgiTiAxMDDCsDE4JzQzLjIiVw!5e0!3m2!1ses-419!2smx!4v1600000000000!5m2!1ses-419!2smx" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div class="contacto-box">
+            <h2>Contáctanos</h2>
+            <p>Visítanos en: <span class="font-destacada">Av. Revolución #123</span></p>
+            <br>
+            <p class="mensaje-dudas">¿Tienes alguna duda sobre nuestros ingredientes o servicios para eventos?</p>
+            <p>¡No dudes en escribirnos!</p>
+            
+            <div class="social-icons">
+                <i class="bi bi-telephone-fill" title="Teléfono"></i>
+                <i class="bi bi-whatsapp" title="WhatsApp"></i>
+                <i class="bi bi-instagram" title="Instagram"></i>
+            </div>
+        </div>
+    </section>
+    <div id="modalTaco" class="modal">
+        <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal()">&times;</span>
+        <div class="modal-flex">
+            <img id="imgModal" src="" alt="Taco Grande">
+            <div class="texto-modal">
+                <h2 id="tituloModal">Nombre del Taco</h2>
+                <p id="descModal">Descripción de los ingredientes...</p>
+                <button class="btn-pedir" onclick="irAlContacto()">¡Lo quiero!</button>
+            </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2025 Tacos Hobita. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Array con las URLs de las imagenes para el fondo de INICIO
+        // NOTA: Reemplaza estas URLs con las rutas de tus imagenes reales.
+        const imagenesFondo = [
+            'media/carrusel_1.jpg',
+            'media/carrusel_2.jpg',
+            'media/carrusel_3.jpg'
+        ];
+
+        let indiceActual = 0;
+        const seccionInicio = document.getElementById('inicio');
+
+        // Función para cambiar el fondo
+        function cambiarFondo() {
+            // Establecemos la imagen de fondo usando CSS inline
+            seccionInicio.style.backgroundImage = `url('${imagenesFondo[indiceActual]}')`;
+            
+            // Incrementamos el índice, si llega al final vuelve a 0
+            indiceActual = (indiceActual + 1) % imagenesFondo.length;
+        }
+
+        // Ejecutar inmediatamente
+        cambiarFondo();
+
+        // Ejecutar cada 5000 milisegundos (5 segundos)
+        setInterval(cambiarFondo, 5000);
+        const modal = document.getElementById("modalTaco");
+        const imgModal = document.getElementById("imgModal");
+        const tituloModal = document.getElementById("tituloModal");
+        const descModal = document.getElementById("descModal");
+
+        // Función que se ejecuta al dar click en una imagen del menú
+        function abrirModal(elementoImagen) {
+            // 1. Muestra la ventana
+            modal.style.display = "flex";
+            
+            // 2. Copia la imagen clickeada a la ventana grande
+            imgModal.src = elementoImagen.src;
+            
+            // 3. Obtiene los datos guardados en los atributos "data-"
+            const titulo = elementoImagen.getAttribute("data-titulo");
+            const descripcion = elementoImagen.getAttribute("data-descripcion");
+            
+            // 4. Pone el texto en la ventana
+            tituloModal.innerText = titulo || "Taco Delicioso"; // Texto por defecto si olvidas ponerlo
+            descModal.innerText = descripcion || "Pregunta por nuestros ingredientes secretos.";
+        }
+
+        // Función para cerrar la ventana
+        function cerrarModal() {
+            modal.style.display = "none";
+        }
+
+        // Cerrar si el usuario hace click fuera de la caja blanca
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                cerrarModal();
+            }
+        }
+        function irAlContacto() {
+            cerrarModal();
+            window.location.href = "#ubicaciones";
+        }
+    </script>
+</body>
+</html>
